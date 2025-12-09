@@ -1,0 +1,256 @@
+[
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "AggregateConcatenate",
+    "RelativePath": "api/LINQ/AggregateConcatenate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "ComplexAggregation",
+    "RelativePath": "api/LINQ/ComplexAggregation",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "FilterDatabyCity",
+    "RelativePath": "api/LINQ/FilterbyCity",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "strCity",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "FilteredAggregation",
+    "RelativePath": "api/LINQ/FilteredAggregation",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "findempnamedJohn",
+    "RelativePath": "api/LINQ/findempnamedJohn",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "strname",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "getDeptwithMaxEmpCount",
+    "RelativePath": "api/LINQ/getDeptwithMaxEmpCount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "GetDeptWithTotSal",
+    "RelativePath": "api/LINQ/GetDeptWithTotSal",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "getEmpgroubyCityDept",
+    "RelativePath": "api/LINQ/getEmpgroubyCityDept",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "getEmpHiredRecently",
+    "RelativePath": "api/LINQ/getEmpHiredRecently",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "topN",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "getEmpwhoEarnmorethnAvg",
+    "RelativePath": "api/LINQ/getEmpwhoEarnmorethnAvg",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "getEmpwithSalRange",
+    "RelativePath": "api/LINQ/getEmpwithSalRange",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "minSal",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "MaxSal",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "getEmpwithStartingLetter",
+    "RelativePath": "api/LINQ/getEmpwithStartingLetter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "letter",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "joinFilterAggre",
+    "RelativePath": "api/LINQ/joinFilterAggre",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "DynamicOrderBy",
+    "RelativePath": "api/LINQ/orderby",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Sortby",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "descending",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "Pagination",
+    "RelativePath": "api/LINQ/Pagination",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "size",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "GetDepartment",
+    "RelativePath": "api/LINQ/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "strSearch",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.LINQController",
+    "Method": "top2salperdept",
+    "RelativePath": "api/LINQ/top2salperdept",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LINQQuerisWithContext.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[LINQQuerisWithContext.WeatherForecast, LINQQuerisWithContext, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

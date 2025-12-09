@@ -1,0 +1,14 @@
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\bin\Debug\net8.0\ComplexLinqQueries.exe
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\bin\Debug\net8.0\ComplexLinqQueries.deps.json
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\bin\Debug\net8.0\ComplexLinqQueries.runtimeconfig.json
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\bin\Debug\net8.0\ComplexLinqQueries.dll
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\bin\Debug\net8.0\ComplexLinqQueries.pdb
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\obj\Debug\net8.0\ComplexLinqQueries.GeneratedMSBuildEditorConfig.editorconfig
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\obj\Debug\net8.0\ComplexLinqQueries.AssemblyInfoInputs.cache
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\obj\Debug\net8.0\ComplexLinqQueries.AssemblyInfo.cs
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\obj\Debug\net8.0\ComplexLinqQueries.csproj.CoreCompileInputs.cache
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\obj\Debug\net8.0\ComplexLinqQueries.dll
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\obj\Debug\net8.0\refint\ComplexLinqQueries.dll
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\obj\Debug\net8.0\ComplexLinqQueries.pdb
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\obj\Debug\net8.0\ComplexLinqQueries.genruntimeconfig.cache
+F:\Interview Practice\latest Interview questions and mini projects\Dot Net Core Projects\LINQ Queries\ComplexLinqQueries\ComplexLinqQueries\obj\Debug\net8.0\ref\ComplexLinqQueries.dll

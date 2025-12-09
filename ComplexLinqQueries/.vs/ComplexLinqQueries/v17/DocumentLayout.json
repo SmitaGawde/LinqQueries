@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDB1C27-0D74-4EDF-B31F-390F455A85ED}|ComplexLinqQueries\\ComplexLinqQueries.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\linq queries\\complexlinqqueries\\complexlinqqueries\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDB1C27-0D74-4EDF-B31F-390F455A85ED}|ComplexLinqQueries\\ComplexLinqQueries.csproj|solutionrelative:complexlinqqueries\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDB1C27-0D74-4EDF-B31F-390F455A85ED}|ComplexLinqQueries\\ComplexLinqQueries.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\linq queries\\complexlinqqueries\\complexlinqqueries\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDB1C27-0D74-4EDF-B31F-390F455A85ED}|ComplexLinqQueries\\ComplexLinqQueries.csproj|solutionrelative:complexlinqqueries\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDB1C27-0D74-4EDF-B31F-390F455A85ED}|ComplexLinqQueries\\ComplexLinqQueries.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\linq queries\\complexlinqqueries\\complexlinqqueries\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDB1C27-0D74-4EDF-B31F-390F455A85ED}|ComplexLinqQueries\\ComplexLinqQueries.csproj|solutionrelative:complexlinqqueries\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDB1C27-0D74-4EDF-B31F-390F455A85ED}|ComplexLinqQueries\\ComplexLinqQueries.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\linq queries\\complexlinqqueries\\complexlinqqueries\\complexquery2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDB1C27-0D74-4EDF-B31F-390F455A85ED}|ComplexLinqQueries\\ComplexLinqQueries.csproj|solutionrelative:complexlinqqueries\\complexquery2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDB1C27-0D74-4EDF-B31F-390F455A85ED}|ComplexLinqQueries\\ComplexLinqQueries.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\linq queries\\complexlinqqueries\\complexlinqqueries\\complexquery1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDB1C27-0D74-4EDF-B31F-390F455A85ED}|ComplexLinqQueries\\ComplexLinqQueries.csproj|solutionrelative:complexlinqqueries\\complexquery1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ComplexQuery2.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\ComplexLinqQueries\\ComplexQuery2.cs",
+              "RelativeDocumentMoniker": "ComplexLinqQueries\\ComplexQuery2.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\ComplexLinqQueries\\ComplexQuery2.cs",
+              "RelativeToolTip": "ComplexLinqQueries\\ComplexQuery2.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:02:36.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\ComplexLinqQueries\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "ComplexLinqQueries\\Models\\Employee.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\ComplexLinqQueries\\Models\\Employee.cs",
+              "RelativeToolTip": "ComplexLinqQueries\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:01:47.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Department.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\ComplexLinqQueries\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "ComplexLinqQueries\\Models\\Department.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\ComplexLinqQueries\\Models\\Department.cs",
+              "RelativeToolTip": "ComplexLinqQueries\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:01:28.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ComplexQuery1.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\ComplexLinqQueries\\ComplexQuery1.cs",
+              "RelativeDocumentMoniker": "ComplexLinqQueries\\ComplexQuery1.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\ComplexLinqQueries\\ComplexQuery1.cs",
+              "RelativeToolTip": "ComplexLinqQueries\\ComplexQuery1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:57:38.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\ComplexLinqQueries\\Program.cs",
+              "RelativeDocumentMoniker": "ComplexLinqQueries\\Program.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\ComplexLinqQueries\\ComplexLinqQueries\\Program.cs",
+              "RelativeToolTip": "ComplexLinqQueries\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:27:44.56Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

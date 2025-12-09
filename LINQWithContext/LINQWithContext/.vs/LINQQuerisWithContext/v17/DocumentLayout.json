@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F6EE4-3742-4E33-9340-7B05D99148D3}|LINQQuerisWithContext\\LINQQuerisWithContext.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\linq queries\\apilinqquerieswithcontext\\linqqueriswithcontext\\linqqueriswithcontext\\controllers\\linqcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F6EE4-3742-4E33-9340-7B05D99148D3}|LINQQuerisWithContext\\LINQQuerisWithContext.csproj|solutionrelative:linqqueriswithcontext\\controllers\\linqcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F6EE4-3742-4E33-9340-7B05D99148D3}|LINQQuerisWithContext\\LINQQuerisWithContext.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\linq queries\\apilinqquerieswithcontext\\linqqueriswithcontext\\linqqueriswithcontext\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F6EE4-3742-4E33-9340-7B05D99148D3}|LINQQuerisWithContext\\LINQQuerisWithContext.csproj|solutionrelative:linqqueriswithcontext\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F6EE4-3742-4E33-9340-7B05D99148D3}|LINQQuerisWithContext\\LINQQuerisWithContext.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\linq queries\\apilinqquerieswithcontext\\linqqueriswithcontext\\linqqueriswithcontext\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F6EE4-3742-4E33-9340-7B05D99148D3}|LINQQuerisWithContext\\LINQQuerisWithContext.csproj|solutionrelative:linqqueriswithcontext\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F6EE4-3742-4E33-9340-7B05D99148D3}|LINQQuerisWithContext\\LINQQuerisWithContext.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\linq queries\\apilinqquerieswithcontext\\linqqueriswithcontext\\linqqueriswithcontext\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F6EE4-3742-4E33-9340-7B05D99148D3}|LINQQuerisWithContext\\LINQQuerisWithContext.csproj|solutionrelative:linqqueriswithcontext\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F6EE4-3742-4E33-9340-7B05D99148D3}|LINQQuerisWithContext\\LINQQuerisWithContext.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\linq queries\\apilinqquerieswithcontext\\linqqueriswithcontext\\linqqueriswithcontext\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F6EE4-3742-4E33-9340-7B05D99148D3}|LINQQuerisWithContext\\LINQQuerisWithContext.csproj|solutionrelative:linqqueriswithcontext\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LINQController.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\LINQQuerisWithContext\\Controllers\\LINQController.cs",
+              "RelativeDocumentMoniker": "LINQQuerisWithContext\\Controllers\\LINQController.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\LINQQuerisWithContext\\Controllers\\LINQController.cs",
+              "RelativeToolTip": "LINQQuerisWithContext\\Controllers\\LINQController.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAmwNoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T14:38:58.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\LINQQuerisWithContext\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "LINQQuerisWithContext\\Data\\AppDBContext.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\LINQQuerisWithContext\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "LINQQuerisWithContext\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAArwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:53:06.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\LINQQuerisWithContext\\Program.cs",
+              "RelativeDocumentMoniker": "LINQQuerisWithContext\\Program.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\LINQQuerisWithContext\\Program.cs",
+              "RelativeToolTip": "LINQQuerisWithContext\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:49:39.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\LINQQuerisWithContext\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "LINQQuerisWithContext\\Models\\Employee.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\LINQQuerisWithContext\\Models\\Employee.cs",
+              "RelativeToolTip": "LINQQuerisWithContext\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:49:14.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\LINQQuerisWithContext\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "LINQQuerisWithContext\\Models\\Department.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\LINQ Queries\\APILINQQueriesWithContext\\LINQQuerisWithContext\\LINQQuerisWithContext\\Models\\Department.cs",
+              "RelativeToolTip": "LINQQuerisWithContext\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:48:40.564Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
